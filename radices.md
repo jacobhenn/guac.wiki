@@ -1,20 +1,35 @@
 *on this page, numbers prefixed with "dec#" are in decimal (base ten).*
 
+# how to
+
+- in input mode, press `#` to enter radix mode
+- in radix mode, type the radix before the `#`
+- to return to input mode, press `space`, `enter`, or `#`
+- continue typing into the input to enter a number in that radix
+
+## converting between radices
+
+- enter a radix with `#` and press `enter` or `space` with no input to convert the selected or topmost expression to the entered radix
+
+# abstract info
+
 - `guac` supports seamless input, computation, and display in any radix from binary to octoctal (dec#64).
 - all radices display using the relevant prefix of `0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!@`.
     - the last two digits are `!` (bang) and `@` (at), because they go on top of `1` and `2` on the keyboard.
         - i would have chosen `+/` or `-_` for consistency with IEEE, but both of those contain a math symbol and it would just be a massive pain.
     - note that arabic numerals and lowercase letters come before uppercase letters.
-        - lowercase comes first becuase it makes it way easier to type in bases below unniftimal (dec#37).
+        - lowercase comes first becuase it makes it way easier to type in radices below unniftimal (dec#37).
 - radices themselves are input and displayed using the separator `#` preceeded by one of two things:
-    - `abbrev`: a case-insensitive [Misalian](https://www.seximal.net/names-of-other-bases) three-letter abbrevitaion (listed below), or
-    - `occ`: how the radix itself is written in octoctal.
+    - a case-insensitive [Misalian](https://www.seximal.net/names-of-other-bases) three-letter abbrevitaion (listed below), or
+    - how the radix itself is written in octoctal.
     - examples
         - `bin#1011` = `2#1011` = `dec#11` = `a#11`
         - `sex#15` = `6#15` = `dec#11` = `a#11`
         - `hex#a` = `g#a` = `dec#11` = `a#11`
 
-# list of base names, abbreviations, and octoctal digits from dec#2 to dec#64
+# radix names
+
+the following is a list of Misalian radix names, abbreviations, and octoctal digits from dec#2 to dec#64
 
 ```
 dec#02 binary               bin 2
