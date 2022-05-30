@@ -1,4 +1,4 @@
-`guac` supports a variety of angle measures.
+`guac` supports a variety of angle measures. change the angle measure with the command `:set angle_measure <value>`.
 
 # list of angle measures
 
