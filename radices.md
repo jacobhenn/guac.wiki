@@ -2,10 +2,13 @@
 
 # how to
 
-- in input mode, press `#` to enter radix mode
-- in radix mode, type the radix before the `#`
-- to return to input mode, press `space`, `enter`, or `#`
-- continue typing into the input to enter a number in that radix
+- inputting in a different radix
+    - in input mode, press `#` to enter radix mode
+    - in radix mode, type the radix before the `#`
+    - to return to input mode, press `space`, `enter`, or `#`
+    - continue typing into the input to enter a number in that radix
+- changing the default radix
+    - use the command `:set radix <value>`.
 
 ## converting between radices
 
