@@ -28,7 +28,7 @@ this doesn't work for all stack operations, though. for example, _swap_ will not
 
 ## other operations
 
-run `guac keys`, or look at the [readme](https://github.com/jacobhenn/guac/README.md) for a list of keys and what they do. all math operations will be on that list.
+run `guac keys`, or look at the [readme](https://github.com/jacobhenn/guac#readme) for a list of keys and what they do. all math operations will be on that list.
 
 # exact & approximate
 
@@ -49,3 +49,10 @@ type `e` during input to use [e-notation](https://en.wikipedia.org/wiki/Scientif
 ## radices
 
 see [radices](https://github.com/jacobhenn/guac/wiki/radices).
+
+# selection
+
+by default, the input field is selected. it is possible to select other expressions on the stack. use the `h` and `l` keys to select left and right respectively. when a stack item other than the input is selected, it acts like the top of the stack. for example, push `45`, `78`, and `19`. press `h` twice to select `78`, and then press backtick. it should turn into `1/78`.
+
+- `<` and `>` move the selected expression.
+- `a` jumps back to the input field.
