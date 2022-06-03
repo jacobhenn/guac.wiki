@@ -32,9 +32,7 @@ run `guac keys`, or look at the [readme](https://github.com/jacobhenn/guac#readm
 
 # exact & approximate
 
-by default, most expressions are displayed *exactly*; for example, two divided by five is displayed as `2/5` instead of `0.4`. press the `;` (semicolon) key to toggle an expression between exact and *approximate* display modes.
-
-*NOTE: approximating more complicated expressions like `sqrt(8/3)` is temporarily not possible. it will be in v0.2.0.*
+by default, most expressions are displayed *exactly*; for example, two divided by five is displayed as `2/5` instead of `0.4`. press the `;` (semicolon) key to toggle an expression between exact and approximate display modes.
 
 # advanced input
 
