@@ -28,7 +28,7 @@
     - examples
         - `bin#1011` = `2#1011` = `dec#11` = `a#11`
         - `sex#15` = `6#15` = `dec#11` = `a#11`
-        - `hex#a` = `g#a` = `dec#11` = `a#11`
+        - `hex#b` = `g#b` = `dec#11` = `a#11`
 
 # radix names
 
